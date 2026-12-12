@@ -1,17 +1,30 @@
 ### Привет! Я Алевтина — Manual QA Engineer 👋
 
 Тестирую веб и мобильные приложения (Android, iOS), REST API и данные в БД.
-Почти 3 года в QA (сервис продажи новостроек Нмаркет.ПРО) и 2+ года в поддержке клиентов банков — умею смотреть на продукт глазами пользователя и понятно описывать проблемы для разработчиков.
+Почти 3 года в QA (сервис продажи новостроек Нмаркет.ПРО) и более 2 лет в поддержке клиентов банков — умею смотреть на продукт глазами пользователя и понятно описывать проблемы для разработчиков.
 
 **Ищу работу:** Junior / Manual QA, техподдержка L2, junior системный аналитик · Алматы или удалённо
 
 #### 🧰 Инструменты
-Chrome DevTools · Postman · Swagger · SQL · Android / iOS · чек-листы, тест-кейсы, баг-репорты
+Chrome DevTools · Postman · Swagger · SQL · Android / iOS · Lighthouse · axe DevTools · чек-листы, тест-кейсы, баг-репорты
 
-#### 📂 Портфолио — [qa-portfolio](https://github.com/dandary/qa-portfolio)
-- [Веб](https://github.com/dandary/qa-portfolio/tree/main/web-testing): чек-лист с результатами прогона, тест-кейсы, 10 баг-репортов
-- [API](https://github.com/dandary/qa-portfolio/tree/main/api-testing): коллекция Postman с автотестами, 6 найденных дефектов API
-- [SQL](https://github.com/dandary/qa-portfolio/tree/main/sql): 15 проверочных запросов на учебной базе
+#### 🔎 Тестирование и качество
+
+| Проект | Что внутри |
+|---|---|
+| [qa-portfolio](https://github.com/dandary/qa-portfolio) | Веб: чек-лист с результатами прогона, тест-кейсы, 10 баг-репортов · API: коллекция Postman с автотестами, 6 дефектов · SQL: проверочные запросы |
+| [Аудит доступности](https://github.com/dandary/frontend-project) | Аудит веб-приложения по WCAG 2.1 (Lighthouse + axe-core) и ручные проверки: 6 дефектов найдено, описано и исправлено, доступность **89 → 100**, повторный аудит |
+
+#### 🛠 Учебные проекты с автотестами
+Во всех проектах — тесты и автоматическая проверка (CI) на каждом изменении.
+
+| Проект | Демо | Тесты |
+|---|---|---|
+| [Генератор персонажей D&D](https://github.com/dandary/arcane-forge-dnd) | [открыть](https://dandary.github.io/arcane-forge-dnd/) | 251 тест, QA-документация: чек-лист, тест-кейсы, баг-репорты |
+| [Счётчик калорий](https://github.com/dandary/CalCalc) | [открыть](https://dandary.github.io/CalCalc/) | 37 тестов, покрытие 100%; найдено и исправлено 9 дефектов |
+| [Вычислитель отличий](https://github.com/dandary/frontend-project-46) | CLI | 71 тест, покрытие 100% |
+| [Валидатор данных](https://github.com/dandary/js-oop-project-62) | библиотека | 53 теста, покрытие 100% |
+| [Игры разума на PHP](https://github.com/dandary/php-project-45) | CLI | 26 тестов, включая бота, который сам проходит игры |
 
 #### 📫 Связь
 Telegram: [@Dandary](https://t.me/Dandary) · English: B1
